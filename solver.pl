@@ -155,13 +155,6 @@ personajes(ej15, [a, b, c]).
 declara(ej15, a, sii(cab(b), cab(c))).
 declara(ej15, b, o(tru(b), cab(b))).
 
-% ---- Ejercicio 17 (plantilla) ----
-% B: o bien A dijo que no era caballero, o yo digo que todos somos truhanes
-% C: exactamente dos de nosotros somos truhanes
-% personajes(ej17, [a, b, c]).
-% declara(ej17, b, o(no(cab(a)), y(tru(a), y(tru(b), tru(c))))).
-% declara(ej17, c, exactamente(2, [a, b, c])).
-
 % -----------------------------------------------------------
 % 8. CONSULTAS DE EJEMPLO
 % -----------------------------------------------------------
