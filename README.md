@@ -94,20 +94,6 @@ Consulta:
 ?- mostrar_soluciones(ej14).
 ```
 
-## Ejercicios de tu lista que se pueden modelar directamente
-
-| Ejercicio | Tipo | Notas |
-|---|---|---|
-| 14 | Caballeros/Truhanes | ✅ Incluido en `ejercicios.pl` |
-| 15 | Caballeros/Truhanes | ✅ Incluido en `ejercicios.pl` |
-| 17 | Caballeros/Truhanes | ⚠️ Plantilla (habla de lo que A dijo) |
-| 18 | Guardias + puertas | ⚠️ Requiere añadir proposiciones de puerta |
-| 19 | Bloques + apagones | ⚠️ Requiere variables de bloque |
-| 21 | Culpabilidad (Craig) | ⚠️ Similar, pero con culpables/no culpables |
-| 22 | Sacerdotes + impostor | ⚠️ Uno y solo un truhan entre caballeros |
-
-Los ejercicios 13, 20 y 23 son del **inspector Craig** (sobre culpabilidad y cómplices), no caballeros/truhanes puros. Se pueden resolver con el mismo motor lógico cambiando la semántica (en lugar de "dice verdad/miente" se usa "culpable/inocente"), pero necesitan una modelación ligeramente distinta.
-
 Si quieres que codifique algún ejercicio específico de tu lista (17, 18, 19, 21, 22...), pégame el enunciado y lo agrego.
 
 ## Licencia
