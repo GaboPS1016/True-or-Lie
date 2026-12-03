@@ -29,8 +29,12 @@ Prolog es un lenguaje **declarativo de lógica**, ideal para este tipo de proble
 True-or-Lie/
 ├── solver.pl       # Motor reutilizable (no lo necesitas modificar)
 ├── ejercicios.pl   # Aquí codificas los enunciados de tus ejercicios
+├── index.html      # Contiene el diseño de una web para mejor práctica
 └── README.md       # Este archivo
 ```
+## Cómo usar (en web)
+
+1. Abre index.html o abre el enlace del final de README.md
 
 ## Cómo usar (en SWI-Prolog)
 
@@ -57,7 +61,7 @@ True-or-Lie/
 
 ## Cómo codificar un ejercicio nuevo
 
-En `ejercicios.pl` (o directamente en la consola) defines dos hechos:
+En `ejercicios.pl` (o directamente en la consola) define dos hechos:
 
 ```prolog
 % 1. Lista de personajes
@@ -94,7 +98,9 @@ Consulta:
 ?- mostrar_soluciones(ej14).
 ```
 
-Si quieres que codifique algún ejercicio específico de tu lista (17, 18, 19, 21, 22...), pégame el enunciado y lo agrego.
+## Dirección Web
+
+https://true-or-lie.gabrielps.workers.dev/
 
 ## Licencia
 
